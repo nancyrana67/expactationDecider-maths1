@@ -141,8 +141,8 @@ demonstration; they do not represent real students.
 The group-discussion and final-result counts are:
 
   Group discussion        Pass     Fail     Total
-  ------------------ --------- -------- ---------
-  Yes                       80       20       100
+ ------------------ --------- -------- ---------
+ Yes                       80       20       100
   No                        60       40       100
   **Total**            **140**   **60**   **200**
 
@@ -179,16 +179,14 @@ The group-discussion and final-result counts are:
 
 ## Statistical Analysis Performed
 
-The complete code, outputs, tables and charts are available in the
-[Practical Jupyter Notebook](Expectation_Decider_Practical.ipynb).
+The complete code, outputs, tables and charts are available in the Practical.ipynb
+
 
 ### 1. Import the Required Libraries
 
 The project imports Pandas, NumPy and Matplotlib. These libraries
 support data handling, numerical calculations and visualisation.
 
-[Open this section in the
-notebook](Expectation_Decider_Practical.ipynb#1-import-the-required-libraries)
 
 ### 2. Generate the Synthetic Dataset
 
@@ -196,8 +194,6 @@ A reproducible dataset of 200 student records is generated. A fixed
 random seed is used so that the generated numeric values can be
 reproduced when the notebook is run again.
 
-[Open this section in the
-notebook](Expectation_Decider_Practical.ipynb#2-generate-the-synthetic-dataset)
 
 ### 3. Data Quality Checks
 
@@ -211,8 +207,6 @@ The dataset is checked for:
 
 Descriptive statistics are also produced for the numeric columns.
 
-[Open this section in the
-notebook](Expectation_Decider_Practical.ipynb#3-data-quality-checks)
 
 ### 4. Understanding Probability --- Empirical Calculations
 
@@ -227,8 +221,6 @@ The notebook also calculates the probability of failing, participating
 in group discussions, and participating in group discussions while
 passing.
 
-[Open this section in the
-notebook](Expectation_Decider_Practical.ipynb#4-understanding-probability--empirical-calculations)
 
 ### 5. Empirical Probability and Theoretical Probability
 
@@ -240,8 +232,7 @@ students pass, assuming a pass probability of 0.70.
 
 \[ P(X=2)=`\binom{3}{2}`{=tex}(0.7)\^2(0.3)=0.441=44.1% \]
 
-[Open this section in the
-notebook](Expectation_Decider_Practical.ipynb#5-empirical-probability-and-theoretical-probability)
+
 
 ### 6. Random Variable and Binomial Probability Distribution
 
@@ -255,8 +246,6 @@ probability distribution and displays it in a table and bar chart.
 -   **Mean:** 2.1
 -   **Variance:** 0.63
 
-[Open this section in the
-notebook](Expectation_Decider_Practical.ipynb#6-random-variable-and-binomial-probability-distribution)
 
 ### 7. Venn Diagram --- Study Hours and Attendance
 
@@ -268,8 +257,7 @@ Two events are compared:
 The generated dataset contains 90 students in Event A, 120 in Event B
 and 60 in their overlap.
 
-[Open this section in the
-notebook](Expectation_Decider_Practical.ipynb#7-venn-diagram--study-hours-and-attendance)
+
 
 ### 8. Contingency Table and Probability Calculations
 
@@ -285,8 +273,7 @@ The notebook calculates:
 Here, G represents group discussion participation and P represents
 passing.
 
-[Open this section in the
-notebook](Expectation_Decider_Practical.ipynb#8-contingency-table-and-probability-calculations)
+
 
 ### 9. Understanding Relationships Between Events
 
@@ -300,8 +287,7 @@ Since these values are not equal, the events are not independent. Since
 their joint probability is not zero, they are not mutually exclusive.
 They are therefore dependent in this illustrative dataset.
 
-[Open this section in the
-notebook](Expectation_Decider_Practical.ipynb#9-understanding-relationships-between-events)
+
 
 ### 10. Bayes' Theorem Application
 
@@ -321,8 +307,7 @@ probability. Bayes' Theorem then gives:
 the synthetic dataset's 70% pass rate. The notebook keeps this
 calculation separate rather than mixing the two sets of assumptions.
 
-[Open this section in the
-notebook](Expectation_Decider_Practical.ipynb#10-bayes-theorem-application)
+
 
 ### 11. Additional Exploratory Analysis
 
@@ -333,16 +318,14 @@ previous test scores by final examination result.
 These are descriptive comparisons and should not be interpreted as proof
 of causation.
 
-[Open this section in the
-notebook](Expectation_Decider_Practical.ipynb#11-additional-exploratory-analysis)
+
 
 ### 12. Final Summary and Business Insights
 
 The final notebook section brings together the main statistical
 findings, interpretations and limitations.
 
-[Open this section in the
-notebook](Expectation_Decider_Practical.ipynb#12-final-summary-and-business-insights)
+
 
 ## Key Findings
 
@@ -407,15 +390,9 @@ establish that any one factor causes a student to pass.
 
 ### Additional submission items
 
-Add these when they are ready:
 
--   **Theory PDF:** Add your completed notebook pages as a PDF and link
-    the file here.
--   **Video explanation:** Upload the 5--10 minute recording to Google
-    Drive or YouTube (Unlisted), then replace the placeholder below with
-    the actual share link.
-
-`[Add your video explanation link here]`
+-   **Theory PDF:** ( https://drive.google.com/file/d/1BdS3Jd9_ShCjJK2Mlspp4IuYKT-aUaou/view?usp=drivesdk )
+-   **Video explanation:** (https://drive.google.com/file/d/1-QeCl9xvuQgBr2qf-4X9EzLICkJ_cPzE/view?usp=drivesdk)
 
 ## How to Run the Notebook
 
